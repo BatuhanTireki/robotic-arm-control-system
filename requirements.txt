@@ -1,0 +1,17 @@
+# Robotik Kol Kontrol Sistemi - Gerekli Kütüphaneler
+
+# Temel Kütüphaneler
+numpy>=1.24.3
+matplotlib>=3.7.1
+
+# Seri İletişim
+pyserial>=3.5
+
+# Veri İşleme (Opsiyonel)
+pandas>=2.0.3
+
+# GUI (Python ile birlikte gelir, yüklemeye gerek yok)
+# tkinter
+
+# Performans İyileştirme (Opsiyonel)
+# numba>=0.57.1
